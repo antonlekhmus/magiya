@@ -1,0 +1,10 @@
+{
+  "name": "magiya",
+  "description": "Монтаж ролика из съёмки на телефон: паузы, «э-э» и повторы вырезаны, крупные русские субтитры, украшение по команде.",
+  "version": "1.0.0",
+  "author": {"name": "Anton Lekhmus"},
+  "homepage": "https://github.com/antonlekhmus/magiya",
+  "repository": "https://github.com/antonlekhmus/magiya",
+  "license": "MIT",
+  "keywords": ["claude", "claude-skills", "video", "subtitles", "montage"]
+}

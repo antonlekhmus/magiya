@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "magiya",
+  "description": "Навык «Магия» для Claude Code",
+  "owner": {"name": "Anton Lekhmus"},
+  "plugins": [
+    {
+      "name": "magiya",
+      "description": "Монтаж ролика из съёмки на телефон с русскими субтитрами.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
